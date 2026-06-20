@@ -149,6 +149,10 @@ GitHub:
 https://github.com/mahinoorbasha-alt/DECODELABS_project2
 ---
 
+Linkdin:
+https://www.linkedin.com/posts/meharunnisa-noorbasha-02706a377_decodelabs-backenddevelopment-nodejs-activity-7471165440761745408-alI_?utm_source=share&utm_medium=member_android&rcm=ACoAAF0XWZ8Bnz_oL82TzwLR23BTx2iD4D0MSTE
+
+
 Acknowledgement
 
 I would like to express my gratitude to DecodeLabs for providing this opportunity to learn, explore, and gain practical experience in Backend API Development through hands-on projects.Replace the GitHub and LinkedIn links with your actual profile links before uploading to GitHub.
